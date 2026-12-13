@@ -1,58 +1,178 @@
-
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Railway Cloud</title>
-    <link rel="stylesheet" href="style.css">
+<!doctype html>
+<html lang="ar" dir="rtl" <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="مشروع تعليمي عن الاستضافة السحابية ومنصة Railway">
+<title>Railway Cloud | مشروع الحوسبة السحابية</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
 </head>
+
 <body>
+    <header class="nav"><a class="brand" href="#home">
 
-    <nav>
-        <strong>Railway Cloud</strong>
-        <span>Cloud Computing Project</span>
-    </nav>
-
-    <header>
-        <span class="tag">CLOUD HOSTING</span>
-        <h1> hello </h1>
-        <p>
-            lplldslsllslslsls hgjhghgj لاستضhgjافة الhjhgjhgjمواقع yfg
-            باستخدام منصة Railway.
-        </p>
-
-        <button onclick="showMessage()">
-            اختبhgjhgjhgjhgjjjjjjjjjjار الموقع
-        </button>
-
-        <p id="message"></p>
+            <span class="logo">R<span>↗</span></span><span>RAILWAY<span class="muted"> / CLOUD
+                    LAB</span></span></a><button id="menu" class="icon" aria-label="القائمة"
+            aria-expanded="false">☰</button>
+        <nav id="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#architecture">البنية
+                السحابية</a><a href="#lab">المختبر</a><a href="#faq">الأسئلة</a></nav><button id="theme" class="icon"
+            aria-label="تبديل المظهر">☀</button>
     </header>
-
-    <section class="cards">
-
-        <article>
-            <h2>☁️ الاستضافة</h2>
-            <p>نشر المواقع والتطبيقات عبر الإنترنت.</p>
-        </article>
-
-        <article>
-            <h2>⚡ hgjhgjhgj التلقائي</h2>
-            <p>تحديث الموقع مباشرة عند تعديل الكود.</p>
-        </article>
-
-        <article>
-            <h2>🔒 الأمان</h2>
-            <p>اتصال آمن باستخدام بروتوكول HTTPS.</p>
-        </article>
-
-    </section>
-
-    <footer>
-        Cloud Computing Project | Railway 2026
-    </footer>
-
-    <script src="script.js"></script>
-
+    <main id="home">
+        <section class="hero wrap">
+            <div class="hero-copy"><span class="eyebrow"><i></i> CLOUD COMPUTING · 2026</span>
+                <h1>من فكرة صغيرة<br>إلى <em>سحابة بلا حدود.</em></h1>
+                <p>رحلة عملية لفهم الاستضافة السحابية، من كتابة أول سطر برمجي إلى نشر موقع متاح عبر الإنترنت باستخدام
+                    Railway.</p>
+                <div class="actions"><a class="btn primary" href="#lab">ابدأ التجربة <span>←</span></a><a class="btn"
+                        href="#services">استكشف المنصة</a></div>
+                <div class="hero-note"><span>✓ نشر سحابي</span><span>✓ تصميم متجاوب</span><span>✓ تجربة تعليمية</span>
+                </div>
+            </div>
+            <div class="visual">
+                <div class="orbit o1"></div>
+                <div class="orbit o2"></div>
+                <div class="core"><span>R</span><small>RAILWAY EDGE</small></div>
+                <div class="node n1">⌘ <b>GitHub</b><small>Source code</small></div>
+                <div class="node n2">◈ <b>Deploy</b><small>Build pipeline</small></div>
+                <div class="node n3">◎ <b>Global web</b><small>HTTPS</small></div>
+                <div class="node n4">▤ <b>Database</b><small>PostgreSQL</small></div>
+                <div class="visual-caption"><i></i> ARCHITECTURE / CONCEPT</div>
+            </div>
+        </section>
+        <section class="stats wrap">
+            <div><strong>03</strong><small>طبقات البنية السحابية</small></div>
+            <div><strong>02</strong><small>طرق نشر الكود</small></div>
+            <div><strong>HTTPS</strong><small>اتصال مشفر</small></div>
+            <div><strong>CI/CD</strong><small>سير عمل التطوير والنشر</small></div>
+        </section>
+        <section id="services" class="section wrap">
+            <div class="section-head"><span class="eyebrow">01 / PLATFORM</span>
+                <h2>كل ما تحتاجه <em>في مكان واحد</em></h2>
+                <p>تعرف على المكونات الأساسية لمنصة الاستضافة الحديثة.</p>
+            </div>
+            <div class="cards">
+                <article><span class="symbol">◎</span>
+                    <h3>استضافة المواقع</h3>
+                    <p>نشر صفحات HTML وواجهات التطبيقات وإتاحتها عبر رابط عام.</p><span class="tag">Static
+                        websites</span>
+                </article>
+                <article><span class="symbol">⌘</span>
+                    <h3>النشر التلقائي</h3>
+                    <p>ربط المستودع بالاستضافة لتحديث التطبيق بعد رفع التعديلات.</p><span class="tag">Git
+                        integration</span>
+                </article>
+                <article><span class="symbol">▤</span>
+                    <h3>قواعد البيانات</h3>
+                    <p>تخزين بيانات التطبيقات وإدارتها باستخدام خدمات مثل PostgreSQL.</p><span class="tag">Persistent
+                        data</span>
+                </article>
+                <article><span class="symbol">◈</span>
+                    <h3>خدمات Backend</h3>
+                    <p>تشغيل واجهات API ومعالجة الطلبات وربط منطق النظام بالبيانات.</p><span class="tag">Compute</span>
+                </article>
+                <article><span class="symbol">⌁</span>
+                    <h3>مراقبة الموارد</h3>
+                    <p>متابعة سجلات التشغيل واستهلاك المعالج والذاكرة والشبكة.</p><span class="tag">Observability</span>
+                </article>
+                <article><span class="symbol">⬡</span>
+                    <h3>الشبكات والأمان</h3>
+                    <p>إدارة النطاقات والاتصال المشفر ومتغيرات البيئة.</p><span class="tag">Networking</span>
+                </article>
+            </div>
+        </section>
+        <section id="architecture" class="section wrap">
+            <div class="section-head"><span class="eyebrow">02 / ARCHITECTURE</span>
+                <h2>كيف ينتقل الكود إلى الإنترنت؟</h2>
+                <p>اختر طريقة النشر وشاهد خطواتها.</p>
+            </div>
+            <div class="panel">
+                <div class="tabs" role="group" aria-label="طريقة النشر"><button class="tab active" data-mode="git"
+                        aria-pressed="true">GitHub</button><button class="tab" data-mode="cli"
+                        aria-pressed="false">Railway CLI</button></div>
+                <div class="pipeline" id="pipeline"></div>
+                <div class="terminal">
+                    <div class="term-head"><span>PowerShell / Demo</span><span>● ● ●</span></div>
+                    <pre id="commands" dir="ltr"></pre><button class="btn small" id="copy">نسخ الأوامر</button><span
+                        id="copy-status" role="status"></span>
+                </div>
+            </div>
+        </section>
+        <section id="lab" class="section wrap">
+            <div class="section-head"><span class="eyebrow">03 / INTERACTIVE LAB</span>
+                <h2>مختبر الحوسبة السحابية</h2>
+                <p>محاكاة تعليمية محلية، لا تتصل بحساب Railway ولا تنشئ خدمات حقيقية.</p>
+            </div>
+            <div class="lab-grid">
+                <article class="panel">
+                    <div class="panel-head">
+                        <h3>محاكاة عملية النشر</h3><span class="tag" id="deploy-state" role="status">Ready</span>
+                    </div>
+                    <p class="muted">شاهد مراحل رفع الكود وبناء المشروع ونشره.</p>
+                    <div class="progress">
+                        <div id="progress"></div>
+                    </div>
+                    <div id="deploy-log" class="logs" dir="ltr" aria-live="polite">&gt; Ready to deploy...</div><button
+                        class="btn primary" id="deploy">تشغيل المحاكاة</button>
+                </article>
+                <article class="panel">
+                    <h3>حاسبة استهلاك الموارد</h3>
+                    <p class="muted">تقدير تعليمي لخدمة حاسوبية، وليس فاتورة حقيقية.</p><label for="cpu">متوسط CPU
+                        <output id="cpu-val"></output></label><input id="cpu" type="range" min="0" max="2" step="0.05"
+                        value="0.1"><label for="ram">متوسط RAM <output id="ram-val"></output></label><input id="ram"
+                        type="range" min="0" max="2" step="0.05" value="0.25"><label for="hours">ساعات التشغيل يومياً
+                        <output id="hours-val"></output></label><input id="hours" type="range" min="1" max="24"
+                        value="8">
+                    <div class="cost"><span>تقدير 30 يوماً</span><strong id="cost"></strong></div><small
+                        class="muted">افتراض تعليمي: 20$ لكل vCPU و10$ لكل GB RAM شهرياً عند التشغيل المستمر. لا يشمل
+                        الاشتراك أو التخزين أو الشبكة. <a href="https://railway.com/pricing" target="_blank"
+                            rel="noopener">الأسعار الرسمية ↗</a></small>
+                </article>
+            </div>
+        </section>
+        <section class="section wrap" id="faq">
+            <div class="section-head"><span class="eyebrow">04 / KNOWLEDGE BASE</span>
+                <h2>أسئلة شائعة</h2>
+            </div>
+            <div class="faq">
+                <details>
+                    <summary>هل يتوقف الموقع إذا أغلقت الكمبيوتر؟</summary>
+                    <p>لا، الموقع المنشور يعمل على بنية الاستضافة السحابية ما دامت الخدمة متاحة.</p>
+                </details>
+                <details>
+                    <summary>ما الفرق بين الموقع الثابت والديناميكي؟</summary>
+                    <p>الثابت يقدم ملفات جاهزة للمتصفح، أما الديناميكي فيمكنه معالجة الطلبات عبر خادم والتعامل مع قاعدة
+                        بيانات.</p>
+                </details>
+                <details>
+                    <summary>هل يجب استخدام GitHub؟</summary>
+                    <p>لا، يمكن أيضاً استخدام Railway CLI لرفع الملفات مباشرة من الجهاز.</p>
+                </details>
+                <details>
+                    <summary>هل يحفظ هذا المختبر البيانات في قاعدة بيانات؟</summary>
+                    <p>لا، هذا المشروع ثابت. المحاكاة والحاسبة تعملان محلياً في المتصفح. قاعدة البيانات ستكون جزءاً من
+                        مشروع لاحق.</p>
+                </details>
+                <details>
+                    <summary>ما الفرق بين CI وCD؟</summary>
+                    <p>CI يدمج التغييرات ويتحقق منها باختبارات آلية عند إعدادها، وCD يجهز الإصدارات أو ينشرها آلياً.</p>
+                </details>
+            </div>
+        </section>
+        <section class="wrap final">
+            <div><span class="eyebrow">READY TO EXPLORE?</span>
+                <h2>ابدأ رحلتك إلى السحابة.</h2>
+                <p>تعرف على الخدمات الفعلية من الموقع والتوثيق الرسمي.</p>
+            </div><a class="btn primary" href="https://railway.com/" target="_blank" rel="noopener">زيارة Railway ↗</a>
+        </section>
+    </main>
+    <footer class="wrap footer">
+        <div><b>RAILWAY / CLOUD LAB</b>
+            <p>مشروع تعليمي مستقل — ليس موقع Railway الرسمي.</p>
+        </div>
+        <div><a href="https://docs.railway.com/" target="_blank" rel="noopener">التوثيق الرسمي ↗</a><small>VERSION 3.0 ·
+                2026</small></div>
+    </footer><button id="top" class="top icon" aria-label="العودة للأعلى" hidden>↑</button>
 </body>
+
 </html>
